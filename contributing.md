@@ -7,13 +7,14 @@ Thanks for helping. Please make sure your suggestion:
 - Is public, maintained and says who made it.
 - Isn't already on the list.
 
-## Adding a Collection
+## Adding a Skill or Collection
 
-- Open one pull request per collection.
-- Add it to the bottom of the section that fits best.
-- Use this format: `[Name](link) - Description.`
+- Open one pull request per skill or collection.
+- Add skills to the bottom of the section that fits best.
+- For a skill, link straight to its folder and use this format: `[Name](link) - Description. By Author.`
+- For a collection, add it to Collections and use this format: `[Name](link) - Description.`
 - Keep the description short and factual. Start with a capital letter and end with a full stop.
-- If you made the collection, say so in the pull request.
+- If you made it, say so in the pull request.
 
 ## Changing or Removing an Entry
 
