@@ -13,6 +13,7 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 - [Product](#product)
 - [Customer Success and Support](#customer-success-and-support)
 - [Leadership](#leadership)
+- [Fundraising](#fundraising)
 - [Operations](#operations)
 - [Finance](#finance)
 - [People and HR](#people-and-hr)
@@ -40,6 +41,18 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 | [Content Atomizer](https://github.com/boringmarketer/boring-marketing-skills/tree/main/skills/content-atomizer) | Turns one finished piece into posts for each platform | [Boring Marketing](https://github.com/boringmarketer) |
 | [Campaign Plan](https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/campaign-plan) | Full campaign brief with audience, messaging, channels and content calendar | [Anthropic](https://github.com/anthropics) |
 | [Performance Report](https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/performance-report) | Marketing report with key metrics, trends, wins and misses | [Anthropic](https://github.com/anthropics) |
+| [Deep GTM Research](https://drive.google.com/file/d/1kcjPZNHY7LCLnJwNnQ0TPS2SqctwTXz6/view) | Researches a go-to-market question, competitors or market size in depth | [Kyle Poyar](https://www.growthunhinged.com) |
+| [Pricing Teardown](https://drive.google.com/file/d/1OdMBIasn2A2zxCXGyNSf0RaTtCLJcoji/view) | Grades your pricing page across 10 areas and prioritises fixes | [Kyle Poyar](https://www.growthunhinged.com) |
+| [Content Editor](https://drive.google.com/file/d/1TgwL19QoCeOUAyka1wlzpVKwn2WgckbV/view) | Pre-publish edit with fact-checking and SEO suggestions | [Kyle Poyar](https://www.growthunhinged.com) |
+| [LinkedIn Punch-Up](https://drive.google.com/file/d/1pRejYnNZNH68KnkLXYsGTGvIp9V2IQnf/view) | Edits and improves LinkedIn drafts before you post | [Kyle Poyar](https://www.growthunhinged.com) |
+| [B2B Newsletter Growth](https://drive.google.com/file/d/1xI8UNLSft0A1J-ZMPfnhkkiQfaNMsk8y/view) | Tactics for growing a B2B newsletter from launch to scale | [Kyle Poyar](https://www.growthunhinged.com) |
+| [Setting Pricing](https://github.com/GTM-Strategist/gtm-strategist-skills/tree/master/.claude/skills/setting-pricing) | Pricing strategy, willingness-to-pay research and business model | [Maja Voje](https://github.com/GTM-Strategist) |
+| [Crafting Positioning](https://github.com/GTM-Strategist/gtm-strategist-skills/tree/master/.claude/skills/crafting-positioning) | Market positioning, messaging and value proposition | [Maja Voje](https://github.com/GTM-Strategist) |
+| [Executing Launch](https://github.com/GTM-Strategist/gtm-strategist-skills/tree/master/.claude/skills/executing-launch) | Launch day plan, support network and launch emails | [Maja Voje](https://github.com/GTM-Strategist) |
+| [Research the Market](https://github.com/AIDevGTM/gtm-cofounder/tree/main/skills/19-research-the-market) | Finds where your buyers already gather and how similar products grew | [AIDevGTM](https://github.com/AIDevGTM) |
+| [First 50 Users](https://github.com/AIDevGTM/gtm-cofounder/tree/main/skills/09-first-50-users) | Gets your first real users through channels they already use | [AIDevGTM](https://github.com/AIDevGTM) |
+| [Growth Loops](https://github.com/AIDevGTM/gtm-cofounder/tree/main/skills/18-growth-loops) | Turns early traction into growth that feeds itself | [AIDevGTM](https://github.com/AIDevGTM) |
+| [Acquisition Channels](https://github.com/RefoundAI/lenny-skills/tree/main/skills/acquisition-channels) | Finds your distribution advantages and the right growth channels | [Refound AI](https://github.com/RefoundAI) |
 
 ## Sales
 
@@ -61,6 +74,12 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 | [Competitive Win-Loss Analysis](https://github.com/LMTYdotcom/skills/tree/main/skills/competitive-win-loss-analysis) | Explains why deals are won or lost against a competitor | [LMTY](https://github.com/LMTYdotcom) |
 | [Deal Desk Operations](https://github.com/NEON-Rutger/B2B-revops-skills/tree/main/deal-desk-operations) | Discount approvals, quote turnaround and pricing exceptions | [Rutger Katz](https://github.com/NEON-Rutger) |
 | [RevOps Forecasting](https://github.com/NEON-Rutger/B2B-revops-skills/tree/main/revops-forecasting) | Fixes forecasts that are consistently wrong | [Rutger Katz](https://github.com/NEON-Rutger) |
+| [ICP Sharpener](https://drive.google.com/file/d/1TlfMPWT85_Dn7WiY2UWfLSYOq4axVp6S/view) | Narrows your ideal customer to two or three specific segments | [Kyle Poyar](https://www.growthunhinged.com) |
+| [GTM Plays Brainstorm](https://drive.google.com/file/d/12zvt35dN-SS3j7VBu-VTSbFeAcsx8rxw/view) | Suggests and ranks outbound plays based on buying signals | [Kyle Poyar](https://www.growthunhinged.com) |
+| [First B2B Customers](https://github.com/RefoundAI/lenny-skills/tree/main/skills/first-b2b-customers) | Finds and closes your first customers through manual, personal selling | [Refound AI](https://github.com/RefoundAI) |
+| [PLG Sales Integration](https://github.com/RefoundAI/lenny-skills/tree/main/skills/plg-sales-integration) | Adds a sales team to a self-serve product to win enterprise deals | [Refound AI](https://github.com/RefoundAI) |
+| [Enterprise Sales Motion](https://github.com/RefoundAI/lenny-skills/tree/main/skills/enterprise-sales-motion) | Founder-led discovery, procurement and building an enterprise sales process | [Refound AI](https://github.com/RefoundAI) |
+| [Founder-Led Sales](https://github.com/AIDevGTM/gtm-cofounder/tree/main/skills/13-founder-led-sales) | First sales conversations, demos, objections and closing | [AIDevGTM](https://github.com/AIDevGTM) |
 
 ## Product
 
@@ -78,6 +97,12 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 | [Metrics Review](https://github.com/anthropics/knowledge-work-plugins/tree/main/product-management/skills/metrics-review) | Reviews product metrics and trends and suggests actions | [Anthropic](https://github.com/anthropics) |
 | [Roadmap Update](https://github.com/anthropics/knowledge-work-plugins/tree/main/product-management/skills/roadmap-update) | Creates, updates or reprioritises a product roadmap | [Anthropic](https://github.com/anthropics) |
 | [MVP Scoping](https://github.com/shawnpang/startup-founder-skills/tree/main/skills/mvp-scoping) | Decides what to build, cut and defer for a first release | [Shawn Pang](https://github.com/shawnpang) |
+| [Collecting Intelligence](https://github.com/GTM-Strategist/gtm-strategist-skills/tree/master/.claude/skills/collecting-intelligence) | Picks your first customer segment through competitor research and interviews | [Maja Voje](https://github.com/GTM-Strategist) |
+| [Validating Customers](https://github.com/GTM-Strategist/gtm-strategist-skills/tree/master/.claude/skills/validating-customers) | Tests who your customers are using experiments and evidence | [Maja Voje](https://github.com/GTM-Strategist) |
+| [Measuring Product-Market Fit](https://github.com/RefoundAI/lenny-skills/tree/main/skills/measuring-pmf) | Judges product-market fit from feedback, retention and organic growth | [Refound AI](https://github.com/RefoundAI) |
+| [Idea Validation](https://github.com/RefoundAI/lenny-skills/tree/main/skills/idea-validation) | Tests the riskiest assumptions behind a new product | [Refound AI](https://github.com/RefoundAI) |
+| [Customer Interviews](https://github.com/RefoundAI/lenny-skills/tree/main/skills/customer-interviews) | Gets past feature requests to the real problem | [Refound AI](https://github.com/RefoundAI) |
+| [Talk to Users](https://github.com/AIDevGTM/gtm-cofounder/tree/main/skills/03-talk-to-users) | Customer discovery with a technical advisory board | [AIDevGTM](https://github.com/AIDevGTM) |
 
 ## Customer Success and Support
 
@@ -94,6 +119,7 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 | [Renewal Prep](https://github.com/gaintrace/customer-success-skills/tree/main/skills/renewal-prep) | Plan and documents for getting a renewal signed | [Gaintrace](https://github.com/gaintrace) |
 | [Health Score Designer](https://github.com/gaintrace/customer-success-skills/tree/main/skills/health-score-designer) | Designs, tests and fixes a customer health score | [Gaintrace](https://github.com/gaintrace) |
 | [Churn Prevention](https://github.com/coreyhaines31/marketingskills/tree/main/skills/churn-prevention) | Cancellation flows, save offers and failed-payment recovery | [Corey Haines](https://github.com/coreyhaines31) |
+| [User Onboarding and Activation](https://github.com/RefoundAI/lenny-skills/tree/main/skills/user-onboarding-activation) | Gets new users to their first moment of value | [Refound AI](https://github.com/RefoundAI) |
 
 ## Leadership
 
@@ -106,9 +132,26 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 | [Delegation](https://github.com/TheCraigHewitt/skills/tree/main/ceo/delegation) | Hands off work when you're the bottleneck | [Craig Hewitt](https://github.com/TheCraigHewitt) |
 | [One-on-Ones](https://github.com/TheCraigHewitt/skills/tree/main/ceo/one-on-ones) | Prep for one-on-ones, feedback and performance conversations | [Craig Hewitt](https://github.com/TheCraigHewitt) |
 | [Board Update](https://github.com/shawnpang/startup-founder-skills/tree/main/skills/board-update) | Investor updates and board decks | [Shawn Pang](https://github.com/shawnpang) |
+| [Brainstorm OKRs](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/brainstorm-okrs) | Team goals with measurable results, tied to company goals | [Pawel Huryn](https://github.com/phuryn) |
+| [High-Stakes Decisions](https://github.com/RefoundAI/lenny-skills/tree/main/skills/high-stakes-decisions) | Frameworks for big decisions that are hard to undo | [Refound AI](https://github.com/RefoundAI) |
+| [Giving Feedback](https://github.com/RefoundAI/lenny-skills/tree/main/skills/giving-feedback) | Feedback that changes behaviour and keeps relationships strong | [Refound AI](https://github.com/RefoundAI) |
+| [Strategy and Roadmap](https://github.com/AIDevGTM/gtm-cofounder/tree/main/skills/01-strategy-and-roadmap) | Honest diagnosis and a prioritised go-to-market roadmap | [AIDevGTM](https://github.com/AIDevGTM) |
+
+## Fundraising
+
+| Skill | Description | Author |
+| --- | --- | --- |
 | [Pitch Deck](https://github.com/shawnpang/startup-founder-skills/tree/main/skills/pitch-deck) | Creates or reviews a seed or Series A pitch deck | [Shawn Pang](https://github.com/shawnpang) |
 | [Investor Research](https://github.com/shawnpang/startup-founder-skills/tree/main/skills/investor-research) | Finds and prioritises investors for a round | [Shawn Pang](https://github.com/shawnpang) |
-| [Brainstorm OKRs](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/brainstorm-okrs) | Team goals with measurable results, tied to company goals | [Pawel Huryn](https://github.com/phuryn) |
+| [Investor Targeting](https://github.com/oncesylvia/fundraising-skills/tree/main/skills/investor-targeting) | Builds a tiered list of investors who fit your stage and sector | [oncesylvia](https://github.com/oncesylvia) |
+| [Investor Due Diligence](https://github.com/oncesylvia/fundraising-skills/tree/main/skills/investor-research) | Researches one investor before you reach out or meet | [oncesylvia](https://github.com/oncesylvia) |
+| [Warm Path Finder](https://github.com/oncesylvia/fundraising-skills/tree/main/skills/warm-path-finder) | Finds the right partner at a fund and who can introduce you | [oncesylvia](https://github.com/oncesylvia) |
+| [Warm Intro](https://github.com/oncesylvia/fundraising-skills/tree/main/skills/warm-intro) | Writes the intro request and a note your contact can forward | [oncesylvia](https://github.com/oncesylvia) |
+| [Pitch Narrative](https://github.com/oncesylvia/fundraising-skills/tree/main/skills/pitch-narrative) | Sharpens your one-liner, elevator pitch and round story | [oncesylvia](https://github.com/oncesylvia) |
+| [Investor Cold Email](https://github.com/oncesylvia/fundraising-skills/tree/main/skills/cold-email) | Short, personal emails to investors with follow-ups | [oncesylvia](https://github.com/oncesylvia) |
+| [Outreach Diagnosis](https://github.com/oncesylvia/fundraising-skills/tree/main/skills/outreach-diagnosis) | Works out why investors aren't replying | [oncesylvia](https://github.com/oncesylvia) |
+| [Pipeline Tracker](https://github.com/oncesylvia/fundraising-skills/tree/main/skills/pipeline-tracker) | Tracks investor conversations, stages and next steps | [oncesylvia](https://github.com/oncesylvia) |
+| [Fundraising](https://github.com/RefoundAI/lenny-skills/tree/main/skills/fundraising) | Choosing between bootstrapping and venture capital, through to closing | [Refound AI](https://github.com/RefoundAI) |
 
 ## Operations
 
@@ -149,6 +192,7 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 | [Onboarding](https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills/onboarding) | New hire checklist and first-week plan | [Anthropic](https://github.com/anthropics) |
 | [Performance Review](https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills/performance-review) | Self-assessment, manager template and calibration prep | [Anthropic](https://github.com/anthropics) |
 | [Compensation Analysis](https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills/comp-analysis) | Pay benchmarking, salary bands and equity modelling | [Anthropic](https://github.com/anthropics) |
+| [Interviewing and Evaluating Candidates](https://github.com/RefoundAI/lenny-skills/tree/main/skills/interviewing-evaluating-candidates) | Interview process based on real-world performance | [Refound AI](https://github.com/RefoundAI) |
 
 ## Legal
 
@@ -191,6 +235,10 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 | [Claude Legal Skill](https://github.com/evolsb/claude-legal-skill) | Contract review that flags risks and suggests redlines | [Christopher Sheehan](https://github.com/evolsb) |
 | [Sales, CEO and Work Skills](https://github.com/TheCraigHewitt/skills) | Sales, CEO, YouTube and everyday work skills | [Craig Hewitt](https://github.com/TheCraigHewitt) |
 | [Growth Unhinged Skills](https://www.growthunhinged.com/p/claude-skills-gtm-and-pricing) | Researches GTM questions and audits pricing pages for buyers and AI agents | [Kyle Poyar](https://www.growthunhinged.com/work-with-kyle) |
+| [GTM Strategist Skills](https://github.com/GTM-Strategist/gtm-strategist-skills) | Guided go-to-market workflow in 12 phases, from foundations to sales | [Maja Voje](https://github.com/GTM-Strategist) |
+| [GTM Co-Founder](https://github.com/AIDevGTM/gtm-cofounder) | Go-to-market for developer tools and AI products | [AIDevGTM](https://github.com/AIDevGTM) |
+| [Lenny Skills](https://github.com/RefoundAI/lenny-skills) | Product, growth and leadership playbooks drawn from Lenny's Podcast and Newsletter | [Refound AI](https://github.com/RefoundAI) |
+| [Founder-Led Fundraising](https://github.com/oncesylvia/fundraising-skills) | Investor targeting, warm intros, outreach and tracking | [oncesylvia](https://github.com/oncesylvia) |
 
 ## Related Lists
 
