@@ -190,6 +190,7 @@ A skill is a folder with a `SKILL.md` file that teaches an AI agent how to do a 
 | [Claude for Legal](https://github.com/anthropics/claude-for-legal) | Commercial, employment, corporate, IP and litigation work | [Anthropic](https://github.com/anthropics) |
 | [Claude Legal Skill](https://github.com/evolsb/claude-legal-skill) | Contract review that flags risks and suggests redlines | [Christopher Sheehan](https://github.com/evolsb) |
 | [Sales, CEO and Work Skills](https://github.com/TheCraigHewitt/skills) | Sales, CEO, YouTube and everyday work skills | [Craig Hewitt](https://github.com/TheCraigHewitt) |
+| [Growth Unhinged Skills](https://www.growthunhinged.com/p/claude-skills-gtm-and-pricing) | Researches GTM questions and audits pricing pages for buyers and AI agents | [Kyle Poyar](https://www.growthunhinged.com/work-with-kyle) |
 
 ## Related Lists
 
